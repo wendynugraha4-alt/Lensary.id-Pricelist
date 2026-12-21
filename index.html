@@ -3,8 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SARYA FRAMES — Fotografer Wisuda & Casual Selebrasi</title>
+  <title>SARYA FRAMES — Fotografer Bali</title>
   
+  <!-- Favicon Logo Brand -->
+  <link rel="icon" type="image/png" href="Sarya Frames Ivory Monogram Logo.png" />
+
   <!-- Tailwind CSS via CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   
@@ -65,10 +68,14 @@
   <header class="sticky top-0 z-40 bg-cream-50/90 backdrop-blur-md border-b border-cream-200/80">
     <div class="max-w-6xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between">
       <!-- Logo / Brand -->
-      <a href="#beranda" class="flex items-center gap-2 group">
-        <span class="w-8 h-8 rounded-full bg-charcoal-900 text-cream-50 flex items-center justify-center font-serif italic text-lg group-hover:bg-earth-500 transition-colors">
-          SF
-        </span>
+      <a href="#beranda" class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded-full overflow-hidden bg-[#221912] border border-earth-500/40 shadow-sm shrink-0 group-hover:scale-105 transition-transform">
+          <img 
+            src="Sarya Frames Ivory Monogram Logo.png" 
+            alt="Logo SARYA FRAMES" 
+            class="w-full h-full object-cover object-center scale-110"
+          />
+        </div>
         <span class="font-serif text-xl sm:text-2xl font-bold tracking-tight text-charcoal-900">
           SARYA <span class="text-earth-500">FRAMES</span>
         </span>
@@ -123,7 +130,7 @@
           <div class="lg:col-span-7 text-center lg:text-left space-y-6">
             <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-cream-200/80 text-charcoal-800 text-xs sm:text-sm font-medium tracking-wide">
               <span class="w-2 h-2 rounded-full bg-earth-500"></span>
-              Wisuda &bull; Casual Selebrasi &bull; Outdoor Session
+              Fotografer Bali &bull; Wisuda &bull; Casual &bull; Prewedding
             </div>
             
             <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.15] text-charcoal-900">
@@ -131,7 +138,7 @@
             </h1>
             
             <p class="text-base sm:text-lg text-charcoal-800/75 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
-              Setiap tawa kelulusan dan perayaan sederhana layak dikenang selamanya. SARYA FRAMES hadir dengan gaya fotografi natural, candid, dan timeless tanpa pose yang kaku.
+              Setiap tawa kelulusan dan perayaan sederhana layak dikenang selamanya. SARYA FRAMES hadir di Bali dengan gaya fotografi natural, candid, dan timeless tanpa pose yang kaku.
             </p>
             
             <div class="pt-2 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
@@ -195,7 +202,7 @@
           <span class="text-xs font-semibold uppercase tracking-widest text-earth-600">Karya Pilihan</span>
           <h2 class="font-serif text-3xl sm:text-4xl font-bold text-charcoal-900">Portofolio SARYA FRAMES</h2>
           <p class="text-sm sm:text-base text-charcoal-800/75">
-            Klik pada foto untuk melihat detail ukuran penuh. Pilih kategori di bawah untuk melihat hasil sesi Wisuda maupun Casual Selebrasi.
+            Klik pada foto untuk melihat detail ukuran penuh. Pilih kategori di bawah untuk melihat hasil sesi Wisuda, Casual Selebrasi, maupun Prewedding.
           </p>
         </div>
 
@@ -209,6 +216,9 @@
           </button>
           <button data-filter="casual" class="filter-btn px-5 py-2.5 rounded-full text-sm font-medium bg-cream-50 text-charcoal-800 border border-cream-200 hover:border-earth-400 transition-all">
             Casual Selebrasi
+          </button>
+          <button data-filter="prewedding" class="filter-btn px-5 py-2.5 rounded-full text-sm font-medium bg-cream-50 text-charcoal-800 border border-cream-200 hover:border-earth-400 transition-all">
+            Prewedding
           </button>
         </div>
 
@@ -317,6 +327,40 @@
             </div>
           </div>
 
+          <!-- Foto 7: Prewedding 1 -->
+          <div class="gallery-item group relative rounded-2xl overflow-hidden bg-cream-200 aspect-[4/5] cursor-pointer shadow-sm hover:shadow-xl" 
+               data-category="prewedding"
+               data-title="Prewedding Adat Bali — Classic Elegance"
+               data-caption="Prewedding Session • Payas Agung">
+            <img 
+              src="20261210-DSC03944.jpg" 
+              alt="Portofolio Prewedding Adat Bali 1" 
+              onerror="this.src='https://placehold.co/800x1000/EDE5D7/2A2826?text=Prewedding+1'"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-charcoal-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+              <span class="text-xs font-medium uppercase tracking-wider text-earth-400">Prewedding</span>
+              <h3 class="font-serif text-lg text-white font-semibold mt-0.5">Prewedding Adat Bali — Classic</h3>
+            </div>
+          </div>
+
+          <!-- Foto 8: Prewedding 2 -->
+          <div class="gallery-item group relative rounded-2xl overflow-hidden bg-cream-200 aspect-[4/5] cursor-pointer shadow-sm hover:shadow-xl" 
+               data-category="prewedding"
+               data-title="Prewedding Adat Bali — Twilight Romance"
+               data-caption="Prewedding Session • Evening Mood">
+            <img 
+              src="20261210-DSC04221.jpg" 
+              alt="Portofolio Prewedding Adat Bali 2" 
+              onerror="this.src='https://placehold.co/800x1000/EDE5D7/2A2826?text=Prewedding+2'"
+              class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-charcoal-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+              <span class="text-xs font-medium uppercase tracking-wider text-earth-400">Prewedding</span>
+              <h3 class="font-serif text-lg text-white font-semibold mt-0.5">Prewedding Adat Bali — Senja</h3>
+            </div>
+          </div>
+
         </div>
       </div>
     </section>
@@ -332,7 +376,7 @@
           <span class="text-xs font-semibold uppercase tracking-widest text-earth-600">Rate Card Transparan</span>
           <h2 class="font-serif text-3xl sm:text-4xl font-bold text-charcoal-900">Paket Sesi Foto</h2>
           <p class="text-sm sm:text-base text-charcoal-800/75">
-            Pilihan paket simpel untuk kebutuhan foto <strong>Wisuda</strong> maupun <strong>Casual Selebrasi</strong>. Tanpa biaya tersembunyi.
+            Pilihan paket simpel untuk kebutuhan foto <strong>Wisuda</strong>, <strong>Casual Selebrasi</strong>, maupun <strong>Prewedding</strong> di Bali. Tanpa biaya tersembunyi.
           </p>
         </div>
 
@@ -531,7 +575,7 @@
                   <svg class="w-5 h-5 text-earth-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
                   </svg>
-                  <span><strong></strong> (Signature Tone)</span>
+                  <span><strong>Signature Tone</strong> Color Grading</span>
                 </li>
                 <li class="flex items-start gap-3">
                   <svg class="w-5 h-5 text-earth-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -558,6 +602,77 @@
                 <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
               </svg>
             </a>
+          </div>
+
+          <!-- PAKET PREWEDDING — Rp 1.200.000 -->
+          <div class="md:col-span-2 relative rounded-3xl bg-white border-2 border-earth-400/70 p-8 sm:p-10 flex flex-col justify-between shadow-lg hover:shadow-xl transition-shadow">
+            <!-- Badge Spesial -->
+            <div class="absolute -top-3.5 right-8 px-4 py-1 rounded-full bg-charcoal-900 text-cream-50 text-xs font-bold tracking-wide uppercase shadow-sm">
+              Spesial Couple &bull; Free Cetak 16R (60x40 cm)
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+              <div class="lg:col-span-5">
+                <div class="flex items-center gap-2 mb-3">
+                  <span class="px-3.5 py-1 rounded-full bg-cream-200/80 text-earth-600 text-xs font-semibold">
+                    Prewedding Session &bull; 2–3 Jam
+                  </span>
+                </div>
+                <h3 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal-900">Paket Prewedding</h3>
+                <p class="text-sm text-charcoal-800/70 mt-2">
+                  Abadikan momen romantis dan intim menjelang hari bahagia bersama pasangan dengan hasil cetak siap pajang.
+                </p>
+
+                <div class="mt-6 pt-6 border-t border-cream-200">
+                  <div class="flex items-baseline gap-1.5">
+                    <span class="text-sm font-medium text-charcoal-800/70">Rp</span>
+                    <span class="font-serif text-4xl sm:text-5xl font-bold text-charcoal-900">1.200.000</span>
+                    <span class="text-sm text-charcoal-800/60">/ sesi (2–3 jam)</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="lg:col-span-7 flex flex-col justify-between space-y-6">
+                <!-- Rincian Fasilitas Prewedding -->
+                <ul class="space-y-3 text-sm text-charcoal-800/85">
+                  <li class="flex items-start gap-3">
+                    <svg class="w-5 h-5 text-earth-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                    </svg>
+                    <span>Durasi pemotretan <strong>2–3 Jam</strong> (eksplorasi konsep & spot lebih leluasa)</span>
+                  </li>
+                  <li class="flex items-start gap-3">
+                    <svg class="w-5 h-5 text-earth-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                    </svg>
+                    <span><strong>Gratis 1 Cetakan Foto Ukuran 16R (60x40 cm) + Bingkai Minimalis</strong></span>
+                  </li>
+                  <li class="flex items-start gap-3">
+                    <svg class="w-5 h-5 text-earth-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                    </svg>
+                    <span><strong>All Files Original & Edited</strong> (Signature Tone) via Google Drive</span>
+                  </li>
+                  <li class="flex items-start gap-3">
+                    <svg class="w-5 h-5 text-earth-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                    </svg>
+                    <span>Konsultasi konsep, lokasi pemotretan & arahan gaya natural</span>
+                  </li>
+                </ul>
+
+                <!-- Tombol WhatsApp Paket Prewedding -->
+                <a href="https://wa.me/6287761424049?text=Halo%20saryaframes!%20Saya%20tertarik%20untuk%20booking%20*Paket%20Prewedding%202-3%20Jam%20(Rp%201.200.000%20-%20Free%201%20Cetakan%2016R%2060x40%20cm%20Bingkai%20Minimalis)*.%20Boleh%20info%20ketersediaan%20jadwalnya%3F" 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   class="w-full py-3.5 px-6 rounded-full bg-charcoal-900 hover:bg-earth-600 text-cream-50 font-semibold text-sm text-center transition-all shadow-md flex items-center justify-center gap-2">
+                  <span>Booking Paket Prewedding</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                  </svg>
+                </a>
+              </div>
+            </div>
           </div>
 
         </div>
@@ -599,7 +714,7 @@
               </h2>
               
               <p class="text-sm sm:text-base text-charcoal-800/80 leading-relaxed">
-                Saya memulai <strong>SARYA FRAMES</strong> dari kecintaan menangkap ekspresi jujur orang-orang saat merayakan pencapaian besar maupun kebahagiaan kecil—mulai dari hari kelulusan wisuda hingga sesi casual selebrasi bersama orang tersayang.
+                Saya memulai <strong>SARYA FRAMES</strong> dari kecintaan menangkap ekspresi jujur orang-orang saat merayakan pencapaian besar maupun kebahagiaan kecil—mulai dari hari kelulusan wisuda, sesi casual selebrasi, hingga prewedding bersama orang tersayang di Bali.
               </p>
               
               <p class="text-sm sm:text-base text-charcoal-800/80 leading-relaxed">
@@ -636,14 +751,23 @@
     <div class="max-w-6xl mx-auto px-5 sm:px-8">
       <div class="flex flex-col md:flex-row items-center justify-between gap-8 pb-10 border-b border-white/10">
         
-        <!-- Brand Footer -->
-        <div class="text-center md:text-left space-y-2">
-          <a href="#beranda" class="font-serif text-2xl font-bold text-white">
-            SARYA <span class="text-earth-400">FRAMES</span>
+        <!-- Brand Footer dengan Logo -->
+        <div class="flex flex-col sm:flex-row items-center text-center sm:text-left gap-4">
+          <a href="#beranda" class="shrink-0">
+            <img 
+              src="Sarya Frames Ivory Monogram Logo.png" 
+              alt="SARYA FRAMES Logo" 
+              class="h-20 w-auto rounded-xl object-contain bg-[#221912] p-1.5 border border-white/10"
+            />
           </a>
-          <p class="text-sm text-cream-200/70 max-w-sm">
-            Jasa fotografi Wisuda & Casual Selebrasi dengan hasil hangat, estetik, dan harga bersahabat.
-          </p>
+          <div class="space-y-1.5">
+            <a href="#beranda" class="font-serif text-2xl font-bold text-white">
+              SARYA <span class="text-earth-400">FRAMES</span>
+            </a>
+            <p class="text-sm text-cream-200/70 max-w-sm">
+              Fotografer Bali untuk Wisuda, Casual Selebrasi & Prewedding dengan hasil hangat, estetik, dan harga bersahabat.
+            </p>
+          </div>
         </div>
 
         <!-- Link Sosial Media & Kontak Langsung -->
@@ -676,7 +800,7 @@
       <!-- Copyright -->
       <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-cream-200/50">
         <p>&copy; <span id="current-year"></span> saryaframes. Seluruh hak cipta dilindungi.</p>
-        <p>Wisuda &bull; Casual Selebrasi &bull; Portrait Photography</p>
+        <p>Fotografer Bali &bull; Wisuda &bull; Casual Selebrasi &bull; Prewedding</p>
       </div>
     </div>
   </footer>
@@ -733,7 +857,7 @@
         });
       }
 
-      // 3. Filter Kategori Portofolio (Semua, Wisuda, Casual Selebrasi)
+      // 3. Filter Kategori Portofolio (Semua, Wisuda, Casual Selebrasi, Prewedding)
       const filterButtons = document.querySelectorAll('.filter-btn');
       const galleryItems = document.querySelectorAll('.gallery-item');
 
